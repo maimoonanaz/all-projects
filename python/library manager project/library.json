@@ -1,0 +1,30 @@
+[
+    {
+        "title": "ishq atish",
+        "author": "sadia rajpoot",
+        "year": 2016,
+        "genre": "romantic, sacrifice, sufism",
+        "read_status": true
+    },
+    {
+        "title": "peer e kamil",
+        "author": "umerah ahmed",
+        "year": 2004,
+        "genre": "Spirituality, Religion, Love, and Sacrifice",
+        "read_status": false
+    },
+    {
+        "title": "namal",
+        "author": "nimra ahmed",
+        "year": 2010,
+        "genre": "fiction, suspense, thriller, romance, mystery, and spirituality",
+        "read_status": false
+    },
+    {
+        "title": "mushaf",
+        "author": "nimrah ahmed",
+        "year": 2021,
+        "genre": "religious/social/romantic urdu",
+        "read_status": false
+    }
+]
